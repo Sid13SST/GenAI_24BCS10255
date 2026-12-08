@@ -1,13 +1,13 @@
-# GenAI
+# GenAI_24BCS10255
 
 Assignments and project work for the AI Engineering (GenAI) course at Scaler School of Technology.
 
-This is the dedicated course repository. All assignments live here, organised week-wise.
+This repository contains the dedicated course work, organised by week.
 
 ## Layout
 
 ```
-GenAI/
+GenAI_24BCS10255/
   week-01/
   week-02/
   week-03/
@@ -15,7 +15,7 @@ GenAI/
   ...
 ```
 
-Each week folder holds that week's assignments. Every assignment gets its own folder with a short README (problem, approach, how to run).
+Each week folder contains assignment folders with a short README covering the problem, approach, and how to run it.
 
 ## Author
 
